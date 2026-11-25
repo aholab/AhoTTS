@@ -54,6 +54,7 @@ GPL-3.0+
 /*
 Version  dd/mm/aa  Autor     Proposito de la edicion
 -------  --------  --------  -----------------------
+2.0.0	 16/04/26  Ibon  	 Soporte para Vits
 1.2.0	 20/04/12  Agustin   cambiada la forma de pasar los parametros usando la clase
 * 								KVStrList, soporte gallego con voz de vigo.
 1.1.0    30/03/12  Agustin   Soporte para inglés, nuevo parametro nombre del
@@ -77,14 +78,14 @@ int main(int argc, char * argv[]){
 // READ INPUT ARGUMENTS
 
 	//define the input defaults arguments
-	KVStrList pro("InputFile=input.txt Lang=eu OutputFile=Output.wav DataPath=data_tts Speed=100 SetDur=n help=n");
+	KVStrList pro("InputFile=input.txt Lang=eu Method=Vits OutputFile=Output.wav DataPath=data_tts Speed=100 SetDur=n help=n");
 	StrList files;
 
 	//define the type of each argument
 	//InputFile=s --> string
 	//Lang=selection
 	clargs2props(argc, argv, pro, files,
-			"InputFile=s Lang={es|eu} OutputFile=s  DataPath=s Speed=s help=b SetDur=b");
+			"InputFile=s Lang={es|eu} OutputFile=s  DataPath=s Speed=s help=b SetDur=b Method=s");
 
 	//Read the values of the input arguments
 	if (pro.bval("help")){
@@ -96,6 +97,7 @@ int main(int argc, char * argv[]){
 	const char *lang = pro.val("Lang");
 	const char *speed=pro.val("Speed");
 	const char *data_path=pro.val("DataPath");
+	const char *method=pro.val("Method");
 	bool SetDur=pro.bbval("SetDur");
 	
 ///////////////////////////////////////////
@@ -104,7 +106,7 @@ int main(int argc, char * argv[]){
 // DEFINE A NEW TTS
 	HTTS *tts = new HTTS;
 	tts->set("PthModel", "Pth1"); //not used but must be defined
-	tts->set("Method", "HTS"); //HTS -> HMM-based method
+	tts->set("Method", method); //HTS -> HMM-based method
 ///////////////////////////////////////////
 
 ///////////////////////////////////////////
@@ -113,16 +115,17 @@ int main(int argc, char * argv[]){
 	if (!strcmp(lang,"es")){
 		tts->set("Lang", "es");
 		char dic_path[1024];
-		sprintf(dic_path, "%s/dicts/es_dicc", data_path);
-		tts->set("HDicDBName",dic_path);
+		sprintf(dic_path, "%s/dicts/es/es_dicc", data_path);
+		tts->set("HDicDB",dic_path);
 	}
 	else if (!strcmp(lang,"eu") || (!strcmp(lang,"cat"))|| (!strcmp(lang,"en"))|| (!strcmp(lang,"gl"))){
 		//Catalan, english and galician languages use Basque Lang to create the TTS
 		//...the actual language is set with "input_multilingual" function
 		tts->set("Lang", "eu");
 		char dic_path[1024];
-		sprintf(dic_path, "%s/dicts/eu_dicc", data_path);
-		tts->set("HDicDBName",dic_path);
+		sprintf(dic_path, "%s/dicts/eu/eu_dicc", data_path);
+		printf("Using dictionary: %s\n", dic_path);
+		tts->set("HDicDB",dic_path);
 	}else
 	{
 		fprintf(stderr,"ERROR: Language %s not suported.\n\tUse one of the following languages {es|eu}\n", lang);
@@ -144,7 +147,8 @@ int main(int argc, char * argv[]){
 	//all the voice models are stored in the folder data_files/voices
 	//the path of data_files is set by data_path variable
 	char voice_path[1024];
-   	if (!strcmp(lang,"eu")){
+	sprintf(voice_path, "%s/voices/aholab_%s/", data_path,lang);
+   	/*if (!strcmp(lang,"eu")){
 		//if(!strcmp(gender,"F"))
 			sprintf(voice_path, "%s/voices/aholab_eu_female/", data_path);//Female Basque Voice
 		//else
@@ -157,7 +161,7 @@ int main(int argc, char * argv[]){
 		//	sprintf(voice_path, "%s/voices/aholab_es_male/", data_path);//Male Spanish Voice
 	}
 	
-	else {fprintf(stderr,"ERROR: Not supported language.\n Plase select one of the available ones {es|eu|en|cat|gl}\n");return -1;}
+	else {fprintf(stderr,"ERROR: Not supported language.\n Plase select one of the available ones {es|eu|en|cat|gl}\n");return -1;}*/
 	// SET THE VOICE PATH
 	tts->set("voice_path", voice_path);
 
@@ -184,7 +188,11 @@ int main(int argc, char * argv[]){
 // CREATE AN OUTPUT WAV FILE
 	printf("Creating output audio file: %s\n", output_file);
 	CAudioFile fout;
-	fout.open(output_file,"w", "SRate=16000.0 NChan=1 FFormat=Wav"); //Mono, 16kHz
+	//fout.open(output_file,"w", "SRate=16000.0 NChan=1 FFormat=Wav"); //Mono, 16kHz this was for HTS
+	char params[256];
+	sprintf(params, "SRate=%d NChan=1 FFormat=Wav",(int)tts->getSRate());
+	//printf("Audio file parameters: %s\n", params);
+	fout.open(output_file,"w", params); //Mono, 16kHz this was for HTS
 ///////////////////////////////////////////
 
 ///////////////////////////////////////////

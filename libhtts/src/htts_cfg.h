@@ -69,6 +69,7 @@ Codificacion................. Borja Etxebarria
 
 Version  dd/mm/aa  Autor     Proposito de la edicion
 -------  --------  --------  -----------------------
+7.0.0    26/01/2026  ISC     A�adir VITS
 1.0.3	 08/11/11  Inaki	 Añadir Catalan (con Festcat)	
 1.0.2	 15/12/10  Inaki	 Añadir Método HTS	
 1.0.1	 03/10/07  Inaki     Añadir Metodo Corpus
@@ -129,8 +130,9 @@ desde el texto de entrada*///INAKI
 /******* Idiomas */
 #define HTTS_LANG_ES     // castellano
 #define HTTS_LANG_EU     // euskara
-#define HTTS_LANG_FESTx     // lenguajes que usan festival, catalan e inglés
-#define HTTS_LANG_GLx      // gallego
+#define HTTS_LANG_EXx     // gallego //a�adido gallego
+#define HTTS_LANG_GLx
+#define HTTS_LANG_CAx
 
 
 /******* Metodos de prosodia-pitch */
@@ -151,6 +153,8 @@ desde el texto de entrada*///INAKI
 
 /******* Metodos de motor de sintesis */
 #define HTTS_METHOD_HTS //INAKI
+#define HTTS_METHOD_TACOn
+#define HTTS_METHOD_VITS
 
 /**********************************************************/
 /**********************************************************/

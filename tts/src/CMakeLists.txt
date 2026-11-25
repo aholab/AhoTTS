@@ -9,7 +9,23 @@ add_executable(tts main.cpp)
 add_executable(tts_client Socket.cpp Socket_Cliente.cpp Cliente.cpp)
 add_executable(tts_server Socket.cpp Socket_Servidor.cpp Servidor.cpp)
 #SET_TARGET_PROPERTIES(tts PROPERTIES LINKER_LANGUAGE CXX)
-target_link_libraries(tts htts)
-target_link_libraries(tts_client htts)
-target_link_libraries(tts_server htts)
-INSTALL_TARGETS(/bin tts tts_client tts_server)
+target_link_libraries(tts PRIVATE htts onnxruntime)
+target_link_libraries(tts_client PRIVATE htts onnxruntime)
+target_link_libraries(tts_server PRIVATE htts onnxruntime)
+
+set_target_properties(tts tts_client tts_server PROPERTIES
+    INSTALL_RPATH "$ORIGIN"
+)
+set_target_properties(tts PROPERTIES
+    BUILD_RPATH "$ORIGIN"
+)
+
+install(TARGETS tts tts_client tts_server
+    RUNTIME DESTINATION bin
+)
+
+# Copiar libonnxruntime.so desde la instalación de libhtts
+set(LIB_INSTALL_DIR "${CMAKE_INSTALL_PREFIX}/lib")
+install(FILES "${LIB_INSTALL_DIR}/libonnxruntime.so"
+    DESTINATION bin
+)

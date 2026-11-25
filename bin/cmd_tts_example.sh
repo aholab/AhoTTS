@@ -15,7 +15,7 @@ for i in $DIRTXT/*.txt;do
 	echo 'Speed='$1
     	cat $i | iconv -f UTF-8 -t WINDOWS-1252 >input.txt
 
-	./tts -Speed=$1 -Lang=eu 
+	./tts -Speed=$1 -Method=Vits  -Lang=eu  
 	
 	mv Output.wav $DIRWAV/$f.$1.wav
 
