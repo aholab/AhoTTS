@@ -1,0 +1,14 @@
+# Target labels
+ onnxruntime-populate
+# Source files and their labels
+/mnt/aholab/inigoh/AhoTTS/libhtts/build/_deps/onnxruntime-subbuild/CMakeFiles/onnxruntime-populate
+/mnt/aholab/inigoh/AhoTTS/libhtts/build/_deps/onnxruntime-subbuild/CMakeFiles/onnxruntime-populate.rule
+/mnt/aholab/inigoh/AhoTTS/libhtts/build/_deps/onnxruntime-subbuild/CMakeFiles/onnxruntime-populate-complete.rule
+/mnt/aholab/inigoh/AhoTTS/libhtts/build/_deps/onnxruntime-subbuild/onnxruntime-populate-prefix/src/onnxruntime-populate-stamp/onnxruntime-populate-build.rule
+/mnt/aholab/inigoh/AhoTTS/libhtts/build/_deps/onnxruntime-subbuild/onnxruntime-populate-prefix/src/onnxruntime-populate-stamp/onnxruntime-populate-configure.rule
+/mnt/aholab/inigoh/AhoTTS/libhtts/build/_deps/onnxruntime-subbuild/onnxruntime-populate-prefix/src/onnxruntime-populate-stamp/onnxruntime-populate-download.rule
+/mnt/aholab/inigoh/AhoTTS/libhtts/build/_deps/onnxruntime-subbuild/onnxruntime-populate-prefix/src/onnxruntime-populate-stamp/onnxruntime-populate-install.rule
+/mnt/aholab/inigoh/AhoTTS/libhtts/build/_deps/onnxruntime-subbuild/onnxruntime-populate-prefix/src/onnxruntime-populate-stamp/onnxruntime-populate-mkdir.rule
+/mnt/aholab/inigoh/AhoTTS/libhtts/build/_deps/onnxruntime-subbuild/onnxruntime-populate-prefix/src/onnxruntime-populate-stamp/onnxruntime-populate-patch.rule
+/mnt/aholab/inigoh/AhoTTS/libhtts/build/_deps/onnxruntime-subbuild/onnxruntime-populate-prefix/src/onnxruntime-populate-stamp/onnxruntime-populate-test.rule
+/mnt/aholab/inigoh/AhoTTS/libhtts/build/_deps/onnxruntime-subbuild/onnxruntime-populate-prefix/src/onnxruntime-populate-stamp/onnxruntime-populate-update.rule

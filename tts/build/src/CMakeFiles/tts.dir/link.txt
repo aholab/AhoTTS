@@ -1,0 +1,1 @@
+/usr/bin/c++ -L/mnt/aholab/inigoh/AhoTTS/lib -rdynamic CMakeFiles/tts.dir/main.cpp.o -o tts   -L../../../lib  -Wl,-rpath,"\$ORIGIN:../../../lib:" -lhtts -lonnxruntime 

@@ -54,6 +54,7 @@ GPL-3.0+
 /*
 Version  dd/mm/aa  Autor     Proposito de la edicion
 -------  --------  --------  -----------------------
+2.0.1    27/11/26  Iñigo     Acabamos el soporte de Vits. Los modelos de voz y diccionarios no estan hardcodea-dos, sino que se pasan como parametros.
 2.0.0	 16/04/26  Ibon  	 Soporte para Vits
 1.2.0	 20/04/12  Agustin   cambiada la forma de pasar los parametros usando la clase
 * 								KVStrList, soporte gallego con voz de vigo.
@@ -78,26 +79,28 @@ int main(int argc, char * argv[]){
 // READ INPUT ARGUMENTS
 
 	//define the input defaults arguments
-	KVStrList pro("InputFile=input.txt Lang=eu Method=Vits OutputFile=Output.wav DataPath=data_tts Speed=100 SetDur=n help=n");
+	KVStrList pro("InputFile=input.txt Lang=eu Method=Vits OutputFile=Output.wav HDicDB=<path_to_dictionary> voice_path=<path_to_voices> Speed=100 SetDur=n help=n");
 	StrList files;
 
 	//define the type of each argument
 	//InputFile=s --> string
 	//Lang=selection
 	clargs2props(argc, argv, pro, files,
-			"InputFile=s Lang={es|eu} OutputFile=s  DataPath=s Speed=s help=b SetDur=b Method=s");
+			"InputFile=s Lang={es|eu} OutputFile=s Speed=s help=b SetDur=b Method=s HDicDB=s voice_path=s");
 
 	//Read the values of the input arguments
 	if (pro.bval("help")){
-		printf("usage: ./tts -InputFile=input.txt -Lang={eu|es} -OutputFile=Output.wav -DataPath=data_tts -Speed=100\n");
+		printf("usage: ./tts -InputFile=input.txt -Lang={eu|es} -HDicDB=<path_to_dictionary> -voice_path=<path_to_voices> -OutputFile=Output.wav -Speed=100\n");
 		return -1;
 	}
 	const char *input_file = pro.val("InputFile");
 	const char *output_file = pro.val("OutputFile");
 	const char *lang = pro.val("Lang");
 	const char *speed=pro.val("Speed");
-	const char *data_path=pro.val("DataPath");
+	//const char *data_path=pro.val("DataPath");
 	const char *method=pro.val("Method");
+	const char *hdicdb=pro.val("HDicDB");
+	const char *voice_path=pro.val("voice_path");
 	bool SetDur=pro.bbval("SetDur");
 	
 ///////////////////////////////////////////
@@ -115,7 +118,9 @@ int main(int argc, char * argv[]){
 	if (!strcmp(lang,"es")){
 		tts->set("Lang", "es");
 		char dic_path[1024];
-		sprintf(dic_path, "%s/dicts/es/es_dicc", data_path);
+		//sprintf(dic_path, "%s/dicts/es/es_dicc", data_path);
+		snprintf(dic_path, sizeof(dic_path), "%s", hdicdb);
+		printf("Using dictionary: %s\n", dic_path);
 		tts->set("HDicDB",dic_path);
 	}
 	else if (!strcmp(lang,"eu") || (!strcmp(lang,"cat"))|| (!strcmp(lang,"en"))|| (!strcmp(lang,"gl"))){
@@ -123,12 +128,13 @@ int main(int argc, char * argv[]){
 		//...the actual language is set with "input_multilingual" function
 		tts->set("Lang", "eu");
 		char dic_path[1024];
-		sprintf(dic_path, "%s/dicts/eu/eu_dicc", data_path);
+		//sprintf(dic_path, "%s/dicts/eu/eu_dicc", data_path);
+		snprintf(dic_path, sizeof(dic_path), "%s", hdicdb);
 		printf("Using dictionary: %s\n", dic_path);
 		tts->set("HDicDB",dic_path);
 	}else
 	{
-		fprintf(stderr,"ERROR: Language %s not suported.\n\tUse one of the following languages {es|eu}\n", lang);
+		fprintf(stderr,"ERROR: Language %s not suported.\n\tUse one of the following languages {es|eu|gl|cat}\n", lang);
 		return -1;
 	}
 ///////////////////////////////////////////
@@ -146,8 +152,9 @@ int main(int argc, char * argv[]){
 // OTHER CONFIGURATIONS (after the tts object is created)
 	//all the voice models are stored in the folder data_files/voices
 	//the path of data_files is set by data_path variable
-	char voice_path[1024];
-	sprintf(voice_path, "%s/voices/aholab_%s/", data_path,lang);
+	char voice_path_set[1024];
+	//sprintf(voice_path, "%s/voices/aholab_%s/", data_path,lang);
+	sprintf(voice_path_set, "%s", voice_path);//voices/aholab_%s/", data_path,lang);
    	/*if (!strcmp(lang,"eu")){
 		//if(!strcmp(gender,"F"))
 			sprintf(voice_path, "%s/voices/aholab_eu_female/", data_path);//Female Basque Voice
@@ -163,7 +170,7 @@ int main(int argc, char * argv[]){
 	
 	else {fprintf(stderr,"ERROR: Not supported language.\n Plase select one of the available ones {es|eu|en|cat|gl}\n");return -1;}*/
 	// SET THE VOICE PATH
-	tts->set("voice_path", voice_path);
+	tts->set("voice_path", voice_path_set);
 
 	if(SetDur)
 		tts->set("vp", "yes");
@@ -215,7 +222,7 @@ int main(int argc, char * argv[]){
 		}
 	///////////////////////////////////////////
 	// INSERT TEXT IN THE TTS OBJECT
-		if(tts->input_multilingual(str, lang, data_path, FALSE)){ //FALSE => str contains the input text
+		if(tts->input_multilingual(str, lang, voice_path_set, FALSE)){ //FALSE => str contains the input text // IHM--> Pongo voice_path_set aunque no se use (antes estaba data_path)
 			short *samples;
 			int len=0;
 			//PROCESS A SENTENCE FROM THE TEXT AND GET "len" samples

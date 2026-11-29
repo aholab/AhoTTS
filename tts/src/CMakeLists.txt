@@ -23,9 +23,14 @@ set_target_properties(tts PROPERTIES
 install(TARGETS tts tts_client tts_server
     RUNTIME DESTINATION bin
 )
+# Copiar libonnxruntime.so desde la instalaciÃ³n de libhtts
+# set(LIB_INSTALL_DIR "${CMAKE_INSTALL_PREFIX}/lib")
+# install(FILES "${LIB_INSTALL_DIR}/libonnxruntime.so"
+#     DESTINATION bin
+# )
 
-# Copiar libonnxruntime.so desde la instalación de libhtts
-set(LIB_INSTALL_DIR "${CMAKE_INSTALL_PREFIX}/lib")
-install(FILES "${LIB_INSTALL_DIR}/libonnxruntime.so"
-    DESTINATION bin
-)
+
+# Copy ONNX Runtime from libhtts's install: the real library file
+# and its version links (.so, .so.1, ...), not just the libonnxruntime.so link
+file(GLOB ONNX_LIBS "${CMAKE_INSTALL_PREFIX}/lib/libonnxruntime.so*")
+install(FILES ${ONNX_LIBS} DESTINATION bin)

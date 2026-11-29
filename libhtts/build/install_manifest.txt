@@ -1,0 +1,5 @@
+/home/aholab/inigoh/AhoTTS/lib/libonnxruntime.so
+/home/aholab/inigoh/AhoTTS/lib/libonnxruntime.so.1
+/home/aholab/inigoh/AhoTTS/lib/libonnxruntime.so.1.23.2
+/home/aholab/inigoh/AhoTTS/lib/libhtts.a
+/home/aholab/inigoh/AhoTTS/lib/libonnxruntime.so
