@@ -209,25 +209,14 @@ CMAKE_STRIP:FILEPATH=/usr/bin/strip
 // Studio IDE projects all commands are done without /nologo.
 CMAKE_VERBOSE_MAKEFILE:BOOL=FALSE
 
-//Directory under which to collect all populated content
-FETCHCONTENT_BASE_DIR:PATH=/home/aholab/inigoh/AhoTTS/libhtts/build/_deps
+//Expected SHA-256 of the package (it changes with the version)
+ONNXRUNTIME_SHA256:STRING=
 
-//Disables all attempts to download or update content and assumes
-// source dirs already exist
-FETCHCONTENT_FULLY_DISCONNECTED:BOOL=OFF
+//Optional: a different download address (a mirror)
+ONNXRUNTIME_URL:STRING=
 
-//Enables QUIET option for all content population
-FETCHCONTENT_QUIET:BOOL=ON
-
-//When not empty, overrides where to find pre-populated content
-// for onnxruntime
-FETCHCONTENT_SOURCE_DIR_ONNXRUNTIME:PATH=
-
-//Enables UPDATE_DISCONNECTED behavior for all content population
-FETCHCONTENT_UPDATES_DISCONNECTED:BOOL=OFF
-
-//Enables UPDATE_DISCONNECTED behavior just for population of onnxruntime
-FETCHCONTENT_UPDATES_DISCONNECTED_ONNXRUNTIME:BOOL=OFF
+//Exact ONNX Runtime version to download
+ONNXRUNTIME_VERSION:STRING=1.23.2
 
 //Value Computed by CMake
 libhtts_BINARY_DIR:STATIC=/home/aholab/inigoh/AhoTTS/libhtts/build

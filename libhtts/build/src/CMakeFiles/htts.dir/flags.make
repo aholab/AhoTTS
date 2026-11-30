@@ -5,13 +5,13 @@
 # compile CXX with /usr/bin/c++
 C_DEFINES = 
 
-C_INCLUDES = -I/home/aholab/inigoh/AhoTTS/libhtts/src/../include -isystem /home/aholab/inigoh/AhoTTS/libhtts/build/_deps/onnxruntime-src/include
+C_INCLUDES = -I/home/aholab/inigoh/AhoTTS/libhtts/src/../include -isystem /home/aholab/inigoh/AhoTTS/libhtts/build/_deps/onnxruntime-1.23.2-linux-x64/include
 
 C_FLAGS = 
 
 CXX_DEFINES = 
 
-CXX_INCLUDES = -I/home/aholab/inigoh/AhoTTS/libhtts/src/../include -isystem /home/aholab/inigoh/AhoTTS/libhtts/build/_deps/onnxruntime-src/include
+CXX_INCLUDES = -I/home/aholab/inigoh/AhoTTS/libhtts/src/../include -isystem /home/aholab/inigoh/AhoTTS/libhtts/build/_deps/onnxruntime-1.23.2-linux-x64/include
 
 CXX_FLAGS = 
 

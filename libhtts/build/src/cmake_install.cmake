@@ -47,6 +47,6 @@ if("x${CMAKE_INSTALL_COMPONENT}x" STREQUAL "xUnspecifiedx" OR NOT CMAKE_INSTALL_
 endif()
 
 if("x${CMAKE_INSTALL_COMPONENT}x" STREQUAL "xUnspecifiedx" OR NOT CMAKE_INSTALL_COMPONENT)
-  file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/lib" TYPE FILE FILES "/home/aholab/inigoh/AhoTTS/libhtts/build/_deps/onnxruntime-src/lib/libonnxruntime.so")
+  file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/lib" TYPE FILE FILES "/home/aholab/inigoh/AhoTTS/libhtts/build/_deps/onnxruntime-1.23.2-linux-x64/lib/libonnxruntime.so")
 endif()
 

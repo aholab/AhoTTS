@@ -24298,11 +24298,11 @@ src/CMakeFiles/htts.dir/htts_io.cpp.o
  /home/aholab/inigoh/AhoTTS/libhtts/src/eu_pos.hpp
  /home/aholab/inigoh/AhoTTS/libhtts/src/uti.h
  /home/aholab/inigoh/AhoTTS/libhtts/src/vits.hpp
- /home/aholab/inigoh/AhoTTS/libhtts/build/_deps/onnxruntime-src/include/onnxruntime_cxx_api.h
- /home/aholab/inigoh/AhoTTS/libhtts/build/_deps/onnxruntime-src/include/onnxruntime_c_api.h
+ /home/aholab/inigoh/AhoTTS/libhtts/build/_deps/onnxruntime-1.23.2-linux-x64/include/onnxruntime_cxx_api.h
+ /home/aholab/inigoh/AhoTTS/libhtts/build/_deps/onnxruntime-1.23.2-linux-x64/include/onnxruntime_c_api.h
  /usr/lib/gcc/x86_64-linux-gnu/12/include/stdbool.h
- /home/aholab/inigoh/AhoTTS/libhtts/build/_deps/onnxruntime-src/include/onnxruntime_ep_c_api.h
- /home/aholab/inigoh/AhoTTS/libhtts/build/_deps/onnxruntime-src/include/onnxruntime_float16.h
+ /home/aholab/inigoh/AhoTTS/libhtts/build/_deps/onnxruntime-1.23.2-linux-x64/include/onnxruntime_ep_c_api.h
+ /home/aholab/inigoh/AhoTTS/libhtts/build/_deps/onnxruntime-1.23.2-linux-x64/include/onnxruntime_float16.h
  /usr/include/c++/12/cstring
  /usr/include/c++/12/array
  /usr/include/c++/12/compare
@@ -24342,7 +24342,7 @@ src/CMakeFiles/htts.dir/htts_io.cpp.o
  /usr/include/c++/12/bits/stl_vector.h
  /usr/include/c++/12/bits/stl_bvector.h
  /usr/include/c++/12/bits/vector.tcc
- /home/aholab/inigoh/AhoTTS/libhtts/build/_deps/onnxruntime-src/include/onnxruntime_cxx_inline.h
+ /home/aholab/inigoh/AhoTTS/libhtts/build/_deps/onnxruntime-1.23.2-linux-x64/include/onnxruntime_cxx_inline.h
  /usr/include/c++/12/algorithm
  /usr/include/c++/12/bits/stl_algo.h
  /usr/include/c++/12/bits/algorithmfwd.h
@@ -24614,11 +24614,11 @@ src/CMakeFiles/htts.dir/httsdo.cpp.o
  /home/aholab/inigoh/AhoTTS/libhtts/src/phmap.hpp
  /home/aholab/inigoh/AhoTTS/libhtts/src/eu_pos.hpp
  /home/aholab/inigoh/AhoTTS/libhtts/src/vits.hpp
- /home/aholab/inigoh/AhoTTS/libhtts/build/_deps/onnxruntime-src/include/onnxruntime_cxx_api.h
- /home/aholab/inigoh/AhoTTS/libhtts/build/_deps/onnxruntime-src/include/onnxruntime_c_api.h
+ /home/aholab/inigoh/AhoTTS/libhtts/build/_deps/onnxruntime-1.23.2-linux-x64/include/onnxruntime_cxx_api.h
+ /home/aholab/inigoh/AhoTTS/libhtts/build/_deps/onnxruntime-1.23.2-linux-x64/include/onnxruntime_c_api.h
  /usr/lib/gcc/x86_64-linux-gnu/12/include/stdbool.h
- /home/aholab/inigoh/AhoTTS/libhtts/build/_deps/onnxruntime-src/include/onnxruntime_ep_c_api.h
- /home/aholab/inigoh/AhoTTS/libhtts/build/_deps/onnxruntime-src/include/onnxruntime_float16.h
+ /home/aholab/inigoh/AhoTTS/libhtts/build/_deps/onnxruntime-1.23.2-linux-x64/include/onnxruntime_ep_c_api.h
+ /home/aholab/inigoh/AhoTTS/libhtts/build/_deps/onnxruntime-1.23.2-linux-x64/include/onnxruntime_float16.h
  /usr/include/c++/12/cstring
  /usr/include/c++/12/array
  /usr/include/c++/12/compare
@@ -24658,7 +24658,7 @@ src/CMakeFiles/htts.dir/httsdo.cpp.o
  /usr/include/c++/12/bits/stl_vector.h
  /usr/include/c++/12/bits/stl_bvector.h
  /usr/include/c++/12/bits/vector.tcc
- /home/aholab/inigoh/AhoTTS/libhtts/build/_deps/onnxruntime-src/include/onnxruntime_cxx_inline.h
+ /home/aholab/inigoh/AhoTTS/libhtts/build/_deps/onnxruntime-1.23.2-linux-x64/include/onnxruntime_cxx_inline.h
  /usr/include/c++/12/algorithm
  /usr/include/c++/12/bits/stl_algo.h
  /usr/include/c++/12/bits/algorithmfwd.h
@@ -33638,11 +33638,11 @@ src/CMakeFiles/htts.dir/vits.cpp.o
  /home/aholab/inigoh/AhoTTS/libhtts/src/hdic.hpp
  /home/aholab/inigoh/AhoTTS/libhtts/src/uttph.hpp
  /home/aholab/inigoh/AhoTTS/libhtts/src/phone.h
- /home/aholab/inigoh/AhoTTS/libhtts/build/_deps/onnxruntime-src/include/onnxruntime_cxx_api.h
- /home/aholab/inigoh/AhoTTS/libhtts/build/_deps/onnxruntime-src/include/onnxruntime_c_api.h
+ /home/aholab/inigoh/AhoTTS/libhtts/build/_deps/onnxruntime-1.23.2-linux-x64/include/onnxruntime_cxx_api.h
+ /home/aholab/inigoh/AhoTTS/libhtts/build/_deps/onnxruntime-1.23.2-linux-x64/include/onnxruntime_c_api.h
  /usr/lib/gcc/x86_64-linux-gnu/12/include/stdbool.h
- /home/aholab/inigoh/AhoTTS/libhtts/build/_deps/onnxruntime-src/include/onnxruntime_ep_c_api.h
- /home/aholab/inigoh/AhoTTS/libhtts/build/_deps/onnxruntime-src/include/onnxruntime_float16.h
+ /home/aholab/inigoh/AhoTTS/libhtts/build/_deps/onnxruntime-1.23.2-linux-x64/include/onnxruntime_ep_c_api.h
+ /home/aholab/inigoh/AhoTTS/libhtts/build/_deps/onnxruntime-1.23.2-linux-x64/include/onnxruntime_float16.h
  /usr/include/c++/12/cstring
  /usr/include/c++/12/array
  /usr/include/c++/12/compare
@@ -33682,7 +33682,7 @@ src/CMakeFiles/htts.dir/vits.cpp.o
  /usr/include/c++/12/bits/stl_vector.h
  /usr/include/c++/12/bits/stl_bvector.h
  /usr/include/c++/12/bits/vector.tcc
- /home/aholab/inigoh/AhoTTS/libhtts/build/_deps/onnxruntime-src/include/onnxruntime_cxx_inline.h
+ /home/aholab/inigoh/AhoTTS/libhtts/build/_deps/onnxruntime-1.23.2-linux-x64/include/onnxruntime_cxx_inline.h
  /usr/include/c++/12/algorithm
  /usr/include/c++/12/bits/stl_algo.h
  /usr/include/c++/12/bits/algorithmfwd.h

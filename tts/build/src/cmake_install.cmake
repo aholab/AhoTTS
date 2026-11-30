@@ -2,7 +2,7 @@
 
 # Set the install prefix
 if(NOT DEFINED CMAKE_INSTALL_PREFIX)
-  set(CMAKE_INSTALL_PREFIX "/usr/local")
+  set(CMAKE_INSTALL_PREFIX "/home/aholab/inigoh/AhoTTS")
 endif()
 string(REGEX REPLACE "/$" "" CMAKE_INSTALL_PREFIX "${CMAKE_INSTALL_PREFIX}")
 
@@ -104,9 +104,8 @@ endif()
 
 if("x${CMAKE_INSTALL_COMPONENT}x" STREQUAL "xUnspecifiedx" OR NOT CMAKE_INSTALL_COMPONENT)
   file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/bin" TYPE FILE FILES
-    "/usr/local/lib/libonnxruntime.so"
-    "/usr/local/lib/libonnxruntime.so.1"
-    "/usr/local/lib/libonnxruntime.so.1.13.1"
+    "/home/aholab/inigoh/AhoTTS/lib/libonnxruntime.so"
+    "/home/aholab/inigoh/AhoTTS/lib/libonnxruntime.so.1"
     )
 endif()
 

@@ -1,3 +1,0 @@
-repository='external project URL'
-module='/home/aholab/inigoh/AhoTTS/libhtts/onnxruntime.tgz'
-tag=''

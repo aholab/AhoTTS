@@ -24183,11 +24183,11 @@ src/CMakeFiles/htts.dir/htts_io.cpp.o: ../src/htts_io.cpp \
   ../src/eu_pos.hpp \
   ../src/uti.h \
   ../src/vits.hpp \
-  _deps/onnxruntime-src/include/onnxruntime_cxx_api.h \
-  _deps/onnxruntime-src/include/onnxruntime_c_api.h \
+  _deps/onnxruntime-1.23.2-linux-x64/include/onnxruntime_cxx_api.h \
+  _deps/onnxruntime-1.23.2-linux-x64/include/onnxruntime_c_api.h \
   /usr/lib/gcc/x86_64-linux-gnu/12/include/stdbool.h \
-  _deps/onnxruntime-src/include/onnxruntime_ep_c_api.h \
-  _deps/onnxruntime-src/include/onnxruntime_float16.h \
+  _deps/onnxruntime-1.23.2-linux-x64/include/onnxruntime_ep_c_api.h \
+  _deps/onnxruntime-1.23.2-linux-x64/include/onnxruntime_float16.h \
   /usr/include/c++/12/cstring \
   /usr/include/c++/12/array \
   /usr/include/c++/12/compare \
@@ -24227,7 +24227,7 @@ src/CMakeFiles/htts.dir/htts_io.cpp.o: ../src/htts_io.cpp \
   /usr/include/c++/12/bits/stl_vector.h \
   /usr/include/c++/12/bits/stl_bvector.h \
   /usr/include/c++/12/bits/vector.tcc \
-  _deps/onnxruntime-src/include/onnxruntime_cxx_inline.h \
+  _deps/onnxruntime-1.23.2-linux-x64/include/onnxruntime_cxx_inline.h \
   /usr/include/c++/12/algorithm \
   /usr/include/c++/12/bits/stl_algo.h \
   /usr/include/c++/12/bits/algorithmfwd.h \
@@ -24498,11 +24498,11 @@ src/CMakeFiles/htts.dir/httsdo.cpp.o: ../src/httsdo.cpp \
   ../src/phmap.hpp \
   ../src/eu_pos.hpp \
   ../src/vits.hpp \
-  _deps/onnxruntime-src/include/onnxruntime_cxx_api.h \
-  _deps/onnxruntime-src/include/onnxruntime_c_api.h \
+  _deps/onnxruntime-1.23.2-linux-x64/include/onnxruntime_cxx_api.h \
+  _deps/onnxruntime-1.23.2-linux-x64/include/onnxruntime_c_api.h \
   /usr/lib/gcc/x86_64-linux-gnu/12/include/stdbool.h \
-  _deps/onnxruntime-src/include/onnxruntime_ep_c_api.h \
-  _deps/onnxruntime-src/include/onnxruntime_float16.h \
+  _deps/onnxruntime-1.23.2-linux-x64/include/onnxruntime_ep_c_api.h \
+  _deps/onnxruntime-1.23.2-linux-x64/include/onnxruntime_float16.h \
   /usr/include/c++/12/cstring \
   /usr/include/c++/12/array \
   /usr/include/c++/12/compare \
@@ -24542,7 +24542,7 @@ src/CMakeFiles/htts.dir/httsdo.cpp.o: ../src/httsdo.cpp \
   /usr/include/c++/12/bits/stl_vector.h \
   /usr/include/c++/12/bits/stl_bvector.h \
   /usr/include/c++/12/bits/vector.tcc \
-  _deps/onnxruntime-src/include/onnxruntime_cxx_inline.h \
+  _deps/onnxruntime-1.23.2-linux-x64/include/onnxruntime_cxx_inline.h \
   /usr/include/c++/12/algorithm \
   /usr/include/c++/12/bits/stl_algo.h \
   /usr/include/c++/12/bits/algorithmfwd.h \
@@ -33473,11 +33473,11 @@ src/CMakeFiles/htts.dir/vits.cpp.o: ../src/vits.cpp \
   ../src/hdic.hpp \
   ../src/uttph.hpp \
   ../src/phone.h \
-  _deps/onnxruntime-src/include/onnxruntime_cxx_api.h \
-  _deps/onnxruntime-src/include/onnxruntime_c_api.h \
+  _deps/onnxruntime-1.23.2-linux-x64/include/onnxruntime_cxx_api.h \
+  _deps/onnxruntime-1.23.2-linux-x64/include/onnxruntime_c_api.h \
   /usr/lib/gcc/x86_64-linux-gnu/12/include/stdbool.h \
-  _deps/onnxruntime-src/include/onnxruntime_ep_c_api.h \
-  _deps/onnxruntime-src/include/onnxruntime_float16.h \
+  _deps/onnxruntime-1.23.2-linux-x64/include/onnxruntime_ep_c_api.h \
+  _deps/onnxruntime-1.23.2-linux-x64/include/onnxruntime_float16.h \
   /usr/include/c++/12/cstring \
   /usr/include/c++/12/array \
   /usr/include/c++/12/compare \
@@ -33517,7 +33517,7 @@ src/CMakeFiles/htts.dir/vits.cpp.o: ../src/vits.cpp \
   /usr/include/c++/12/bits/stl_vector.h \
   /usr/include/c++/12/bits/stl_bvector.h \
   /usr/include/c++/12/bits/vector.tcc \
-  _deps/onnxruntime-src/include/onnxruntime_cxx_inline.h \
+  _deps/onnxruntime-1.23.2-linux-x64/include/onnxruntime_cxx_inline.h \
   /usr/include/c++/12/algorithm \
   /usr/include/c++/12/bits/stl_algo.h \
   /usr/include/c++/12/bits/algorithmfwd.h \
@@ -34356,7 +34356,7 @@ src/CMakeFiles/htts.dir/xx_uti.cpp.o: ../src/xx_uti.cpp \
 
 /usr/include/c++/12/array:
 
-_deps/onnxruntime-src/include/onnxruntime_ep_c_api.h:
+_deps/onnxruntime-1.23.2-linux-x64/include/onnxruntime_ep_c_api.h:
 
 ../src/httsdo.hpp:
 
@@ -34458,8 +34458,6 @@ _deps/onnxruntime-src/include/onnxruntime_ep_c_api.h:
 
 ../src/es_pow1.cpp:
 
-_deps/onnxruntime-src/include/onnxruntime_cxx_inline.h:
-
 /usr/include/c++/12/bits/stl_tempbuf.h:
 
 ../src/es_phtr.cpp:
@@ -34533,6 +34531,8 @@ _deps/onnxruntime-src/include/onnxruntime_cxx_inline.h:
 ../src/utt.hpp:
 
 ../src/scapedo.hpp:
+
+_deps/onnxruntime-1.23.2-linux-x64/include/onnxruntime_c_api.h:
 
 ../src/scapeseq.hpp:
 
@@ -34722,6 +34722,8 @@ _deps/onnxruntime-src/include/onnxruntime_cxx_inline.h:
 
 ../src/HTS_engine.h:
 
+_deps/onnxruntime-1.23.2-linux-x64/include/onnxruntime_cxx_api.h:
+
 /usr/include/c++/12/backward/binders.h:
 
 /usr/include/c++/12/bits/move.h:
@@ -34776,6 +34778,8 @@ _deps/onnxruntime-src/include/onnxruntime_cxx_inline.h:
 
 /usr/include/x86_64-linux-gnu/bits/floatn.h:
 
+_deps/onnxruntime-1.23.2-linux-x64/include/onnxruntime_cxx_inline.h:
+
 ../src/kindof.hpp:
 
 /usr/include/x86_64-linux-gnu/bits/types/struct_itimerspec.h:
@@ -34824,7 +34828,7 @@ _deps/onnxruntime-src/include/onnxruntime_cxx_inline.h:
 
 ../src/listt_2.cpp:
 
-_deps/onnxruntime-src/include/onnxruntime_cxx_api.h:
+_deps/onnxruntime-1.23.2-linux-x64/include/onnxruntime_float16.h:
 
 ../src/xx_uti.hpp:
 
@@ -35210,8 +35214,6 @@ _deps/onnxruntime-src/include/onnxruntime_cxx_api.h:
 
 /usr/include/c++/12/bits/stl_function.h:
 
-_deps/onnxruntime-src/include/onnxruntime_float16.h:
-
 /usr/include/c++/12/initializer_list:
 
 /usr/include/limits.h:
@@ -35235,8 +35237,6 @@ _deps/onnxruntime-src/include/onnxruntime_float16.h:
 /usr/include/errno.h:
 
 /usr/include/x86_64-linux-gnu/bits/errno.h:
-
-_deps/onnxruntime-src/include/onnxruntime_c_api.h:
 
 ../src/chset.c:
 

@@ -1,0 +1,5 @@
+/home/aholab/inigoh/AhoTTS/bin/tts
+/home/aholab/inigoh/AhoTTS/bin/tts_client
+/home/aholab/inigoh/AhoTTS/bin/tts_server
+/home/aholab/inigoh/AhoTTS/bin/libonnxruntime.so
+/home/aholab/inigoh/AhoTTS/bin/libonnxruntime.so.1
