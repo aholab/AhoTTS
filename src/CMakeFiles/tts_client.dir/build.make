@@ -124,6 +124,8 @@ src/tts_client: src/CMakeFiles/tts_client.dir/Socket.cpp.o
 src/tts_client: src/CMakeFiles/tts_client.dir/Socket_Cliente.cpp.o
 src/tts_client: src/CMakeFiles/tts_client.dir/Cliente.cpp.o
 src/tts_client: src/CMakeFiles/tts_client.dir/build.make
+src/tts_client: tts/src/../../libhtts/extlangs/extlangling_ca/lib/libahotts_espeak_monolithic.a
+src/tts_client: tts/src/../../libhtts/extlangs/extlangling_gl/lib/libahotts_cotovia_monolithic.a
 src/tts_client: src/CMakeFiles/tts_client.dir/link.txt
 	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --bold --progress-dir=/home/aholab/inigoh/AhoTTS/CMakeFiles --progress-num=$(CMAKE_PROGRESS_4) "Linking CXX executable tts_client"
 	cd /home/aholab/inigoh/AhoTTS/src && $(CMAKE_COMMAND) -E cmake_link_script CMakeFiles/tts_client.dir/link.txt --verbose=$(VERBOSE)

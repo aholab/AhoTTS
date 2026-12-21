@@ -1,0 +1,1 @@
+/usr/bin/c++ -rdynamic CMakeFiles/tts_client.dir/Socket.cpp.o CMakeFiles/tts_client.dir/Socket_Cliente.cpp.o CMakeFiles/tts_client.dir/Cliente.cpp.o -o tts_client   -L../../../lib  -Wl,-rpath,../../../lib: -lhtts ../../libhtts/extlangs/extlangling_ca/lib/libahotts_espeak_monolithic.a ../../libhtts/extlangs/extlangling_gl/lib/libahotts_cotovia_monolithic.a -lonnxruntime 

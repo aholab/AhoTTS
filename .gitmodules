@@ -1,0 +1,6 @@
+[submodule "libhtts/extlangs/extlanling_ca"]
+	path = libhtts/extlangs/extlanling_ca
+	url = https://github.com/aholab/extlangling_ca.git
+[submodule "libhtts/extlangs/extlanling_gl"]
+	path = libhtts/extlangs/extlanling_gl
+	url = https://github.com/aholab/extlangling_gl.git

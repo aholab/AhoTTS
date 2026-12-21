@@ -17,7 +17,8 @@ htts_io.cpp httsmsg.c httsmsg.h io.cpp isofilt.c isofilt.h kindof.hpp lingp.hpp 
 pronun.hpp roman.c roman.h romanhilvl.cpp romanhilvl.hpp samp_0.cpp samp.cpp samp.hpp sca_pau.cpp scapedo.cpp scapedo.hpp scapeseq.cpp scapeseq.hpp string.cpp string_gcc.cpp string_gcc.hpp string.hpp strl.hpp strl.cpp 
 strl_2.cpp symbolexp.c symbolexp.h t2l.cpp t2l.hpp t2u_do.cpp t2u.hpp t2u_io.cpp tdef.h timehilvl.cpp timehilvl.hpp tnor.h u2w.cpp u2w.hpp units.cpp units.hpp uti.h uti_die.c uti_path.c uti_str.c utt.cpp uttdph.hpp 
 utt.hpp uttph.cpp uttph.hpp uttws.cpp uttws.hpp virtual.cpp wordchop.cpp wordchop.hpp wrkbuff.h wrkbuff.c wsdump.cpp wsdump.hpp xx_uti.cpp xx_uti.hpp eu_dur1.cpp eu_proso.cpp eu_dur2.cpp eu_pth1.cpp eu_pow1.cpp 
-es_proso.cpp es_dur1.cpp es_dur2.cpp es_pth1.cpp es_pow1.cpp vits.cpp vits.hpp)
+es_proso.cpp es_dur1.cpp es_dur2.cpp es_pth1.cpp es_pow1.cpp vits.cpp vits.hpp extlangling_ca.hpp extlangling_gl.hpp wrapper.cpp wrapper.hpp ex_ling.cpp ex_lingp.hpp ex_pau1.cpp ex_pause.cpp ex_w2ph.cpp sust.cpp
+tfil_do.cpp tfil_io.cpp tfil.hpp)
 
 target_include_directories(htts
     PUBLIC

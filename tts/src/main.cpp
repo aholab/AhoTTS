@@ -54,6 +54,7 @@ GPL-3.0+
 /*
 Version  dd/mm/aa  Autor     Proposito de la edicion
 -------  --------  --------  -----------------------
+2.0.2	 17/12/26  Iñigo     Añadimos catalan y gallego
 2.0.1    27/11/26  Iñigo     Acabamos el soporte de Vits. Los modelos de voz y diccionarios no estan hardcodea-dos, sino que se pasan como parametros.
 2.0.0	 16/04/26  Ibon  	 Soporte para Vits
 1.2.0	 20/04/12  Agustin   cambiada la forma de pasar los parametros usando la clase
@@ -86,11 +87,11 @@ int main(int argc, char * argv[]){
 	//InputFile=s --> string
 	//Lang=selection
 	clargs2props(argc, argv, pro, files,
-			"InputFile=s Lang={es|eu} OutputFile=s Speed=s help=b SetDur=b Method=s HDicDB=s voice_path=s");
+			"InputFile=s Lang={es|eu|ca|gl} OutputFile=s Speed=s help=b SetDur=b Method=s HDicDB=s voice_path=s");
 
 	//Read the values of the input arguments
 	if (pro.bval("help")){
-		printf("usage: ./tts -InputFile=input.txt -Lang={eu|es} -HDicDB=<path_to_dictionary> -voice_path=<path_to_voices> -OutputFile=Output.wav -Speed=100\n");
+		printf("usage: ./tts -InputFile=input.txt -Lang={eu|es|ca|gl} -HDicDB=<path_to_dictionary> -voice_path=<path_to_voices> -OutputFile=Output.wav -Speed=100\n");
 		return -1;
 	}
 	const char *input_file = pro.val("InputFile");
@@ -115,26 +116,29 @@ int main(int argc, char * argv[]){
 ///////////////////////////////////////////
 // SELECT A DICTIONARY DEPENDING ON THE LANGUAGE
 // Language (Lang) must be set before creating the tts (see below)
-	if (!strcmp(lang,"es")){
-		tts->set("Lang", "es");
-		char dic_path[1024];
+	if (!strcmp(lang,"es") || !strcmp(lang,"eu") || (!strcmp(lang,"ca"))||(!strcmp(lang,"gl"))){
+		tts->set("Lang", lang);
+		//char dic_path[1024];
 		//sprintf(dic_path, "%s/dicts/es/es_dicc", data_path);
-		snprintf(dic_path, sizeof(dic_path), "%s", hdicdb);
-		printf("Using dictionary: %s\n", dic_path);
-		tts->set("HDicDB",dic_path);
+		//snprintf(dic_path, sizeof(dic_path), "%s", hdicdb);
+		printf("Using dictionary: %s\n", hdicdb);
+		tts->set("HDicDB",hdicdb);
 	}
-	else if (!strcmp(lang,"eu") || (!strcmp(lang,"cat"))|| (!strcmp(lang,"en"))|| (!strcmp(lang,"gl"))){
+/* 	else if (!strcmp(lang,"eu") || (!strcmp(lang,"ca"))|| (!strcmp(lang,"en"))|| (!strcmp(lang,"gl"))){
 		//Catalan, english and galician languages use Basque Lang to create the TTS
 		//...the actual language is set with "input_multilingual" function
-		tts->set("Lang", "eu");
+		char lang_set[10];
+		snprintf(lang_set, sizeof(lang_set), "%s", lang);
+		tts->set("Lang", lang_set);
 		char dic_path[1024];
 		//sprintf(dic_path, "%s/dicts/eu/eu_dicc", data_path);
 		snprintf(dic_path, sizeof(dic_path), "%s", hdicdb);
 		printf("Using dictionary: %s\n", dic_path);
-		tts->set("HDicDB",dic_path);
-	}else
+		tts->set("HDicDB",hdicdb); 
+	}*/
+	else
 	{
-		fprintf(stderr,"ERROR: Language %s not suported.\n\tUse one of the following languages {es|eu|gl|cat}\n", lang);
+		fprintf(stderr,"ERROR: Language %s not suported.\n\tUse one of the following languages {es|eu|gl|ca}\n", lang);
 		return -1;
 	}
 ///////////////////////////////////////////

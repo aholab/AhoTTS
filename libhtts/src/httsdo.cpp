@@ -66,6 +66,7 @@ Codificacion................. Borja Etxebarria
 
 Version  dd/mm/aa  Autor     Proposito de la edicion
 -------  --------  --------  -----------------------
+8.0.0    18/12/26  IñigoH     Se modidica el HTTSDo para que pueda trabajar con el main.cpp
 7.0.0    22/12/2025 ISC       ExtLangLing
 4.0.0	 19/12/25  ISC 		 Version using multilingual functions for public repo and non-linux platforms
 3.0.0    09/02/23  Inigo     Integrate Tacotron model
@@ -195,6 +196,9 @@ HTTSDo::HTTSDo( VOID )
 	lingp=NULL;
 	utt=NULL;
 	u2w=NULL;
+#ifdef HTTS_LANG_EX
+	miWrapper=NULL;
+#endif
 
 	localdb=TRUE;
 
@@ -1171,11 +1175,16 @@ const CHAR* HTTSDo::get( const CHAR* param )
 //inaki
 //inaki
 //devuelve número de muestras sintetizadas y las almacena en short **samples
-int HTTSDo::synthesize_do_next_sentence( const CHAR *lang, short **samples) {
+int HTTSDo::synthesize_do_next_sentence( const CHAR *lang_in, short **samples) {
     int num_muestras = 0;
+	char lang [10]; //InigoHM
+	strcpy(lang,lang_in); //InigoHM
     Utt *u = NULL;
     BOOL flush = FALSE;
 #ifdef HTTS_LANG_EX
+	
+	strcpy(lang,this->lang); //InigoHM
+	//printf("***lang: %s\n", lang); //InigoHM
     if (!strcmp(lang, "ex")) {
         u = t2u_ex->output(&flush);
     } else {
@@ -1249,12 +1258,14 @@ int HTTSDo::synthesize_do_next_sentence( const CHAR *lang, short **samples) {
 /**********************************************************/
 /**********************************************************/
 //inaki
-BOOL HTTSDo::synthesize_do_input( const CHAR *str, const CHAR *lang , BOOL InputIsFile /*=FALSE*/, const CHAR *data_path){
+BOOL HTTSDo::synthesize_do_input( const CHAR *str, const CHAR *lang_in , BOOL InputIsFile /*=FALSE*/, const CHAR *data_path){
 
 	BOOL flush=FALSE;
 	assert(created);
 	strcpy(DataPath, data_path);
 	//para euskera y castellano usamos código ahoTTS
+	char lang [10]; //InigoHM
+	strcpy(lang,lang_in); //InigoHM
 	
 
 
@@ -1263,7 +1274,10 @@ BOOL HTTSDo::synthesize_do_input( const CHAR *str, const CHAR *lang , BOOL Input
 //		INT ret=t2u->input(str);
     #ifdef USE_TOKENIZER
         #ifdef HTTS_LANG_EX
-        if(strcmp(lang,"ex")){
+		//printf("***langs_input_lehen: %s\n", lang); //InigoHM
+		strcpy(lang, this->lang); //InigoHM
+		//printf("***lang_input: %s\n", lang); //InigoHM
+        if(strcmp(lang,"ex")){ 
         #endif
 		assert(t2u);
             INT ret=t2u->input(str);

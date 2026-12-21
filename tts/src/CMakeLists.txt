@@ -9,10 +9,15 @@ add_executable(tts main.cpp)
 add_executable(tts_client Socket.cpp Socket_Cliente.cpp Cliente.cpp)
 add_executable(tts_server Socket.cpp Socket_Servidor.cpp Servidor.cpp)
 #SET_TARGET_PROPERTIES(tts PROPERTIES LINKER_LANGUAGE CXX)
-target_link_libraries(tts PRIVATE htts onnxruntime)
-target_link_libraries(tts_client PRIVATE htts onnxruntime)
-target_link_libraries(tts_server PRIVATE htts onnxruntime)
+set(EXTLANGS_DIR ${CMAKE_CURRENT_SOURCE_DIR}/../../libhtts/extlangs)  # adjust this path
+set(EXTLANG_LIBS
+    ${EXTLANGS_DIR}/extlangling_ca/lib/libahotts_espeak_monolithic.a
+    ${EXTLANGS_DIR}/extlangling_gl/lib/libahotts_cotovia_monolithic.a
+)
 
+target_link_libraries(tts        PRIVATE htts ${EXTLANG_LIBS} onnxruntime)
+target_link_libraries(tts_client PRIVATE htts ${EXTLANG_LIBS} onnxruntime)
+target_link_libraries(tts_server PRIVATE htts ${EXTLANG_LIBS} onnxruntime)
 set_target_properties(tts tts_client tts_server PROPERTIES
     INSTALL_RPATH "$ORIGIN"
 )

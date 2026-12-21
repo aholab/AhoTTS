@@ -1,1 +1,1 @@
-/usr/bin/c++ -rdynamic CMakeFiles/tts.dir/main.cpp.o -o tts   -L../../../lib  -Wl,-rpath,"\$ORIGIN:../../../lib:" -lhtts -lonnxruntime 
+/usr/bin/c++ -rdynamic CMakeFiles/tts.dir/main.cpp.o -o tts   -L../../../lib  -Wl,-rpath,"\$ORIGIN:../../../lib:" -lhtts ../tts/src/../../libhtts/extlangs/extlangling_ca/lib/libahotts_espeak_monolithic.a ../tts/src/../../libhtts/extlangs/extlangling_gl/lib/libahotts_cotovia_monolithic.a -lonnxruntime 

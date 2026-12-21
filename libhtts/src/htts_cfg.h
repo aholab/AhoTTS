@@ -69,7 +69,7 @@ Codificacion................. Borja Etxebarria
 
 Version  dd/mm/aa  Autor     Proposito de la edicion
 -------  --------  --------  -----------------------
-7.0.0    26/01/2026  ISC     A�adir VITS
+7.0.0    26/01/2026  ISC     A�adir VITS
 1.0.3	 08/11/11  Inaki	 Añadir Catalan (con Festcat)	
 1.0.2	 15/12/10  Inaki	 Añadir Método HTS	
 1.0.1	 03/10/07  Inaki     Añadir Metodo Corpus
@@ -130,9 +130,9 @@ desde el texto de entrada*///INAKI
 /******* Idiomas */
 #define HTTS_LANG_ES     // castellano
 #define HTTS_LANG_EU     // euskara
-#define HTTS_LANG_EXx     // gallego //a�adido gallego
-#define HTTS_LANG_GLx
-#define HTTS_LANG_CAx
+#define HTTS_LANG_EX     // gallego //a�adido gallego
+#define HTTS_LANG_GL
+#define HTTS_LANG_CA
 
 
 /******* Metodos de prosodia-pitch */
@@ -169,7 +169,7 @@ los defines anteriores */
 #error  No synthesis method (motor) is compiled in!
 #endif
 
-#if !defined(HTTS_LANG_ES)&&!defined(HTTS_LANG_EU)&&!defined(HTTS_LANG_FEST)&&!defined(HTTS_LANG_GL)
+#if !defined(HTTS_LANG_ES)&&!defined(HTTS_LANG_EU)&&!defined(HTTS_LANG_CA)&&!defined(HTTS_LANG_GL)
 #error  No language is compiled in!
 #endif
 
